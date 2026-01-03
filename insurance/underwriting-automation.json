@@ -1,0 +1,54 @@
+{
+  "category": "insurance",
+  "subcategory": "underwriting-automation",
+  "last_updated": "2024-12",
+  "sample_size": 31,
+  "methodology_notes": "AI-assisted underwriting implementations in commercial and personal lines. Minimum 6-month production deployment. Metrics from new business and renewal underwriting combined.",
+  "benchmarks": {
+    "decision_time_reduction": {
+      "description": "Reduction in average time from submission to underwriting decision",
+      "unit": "percent",
+      "p25": 30,
+      "p50": 55,
+      "p75": 75,
+      "p90": 90,
+      "notes": "Personal lines typically see faster improvements than commercial. Complex commercial risks may still require specialist review regardless of AI capability."
+    },
+    "straight_through_processing": {
+      "description": "Percentage of submissions processed without underwriter intervention",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 80,
+      "notes": "Higher rates achieved in personal lines and small commercial. Large commercial and specialty lines typically require human expertise for risk assessment."
+    },
+    "quote_accuracy": {
+      "description": "Percentage of AI-generated quotes within acceptable variance of experienced underwriter pricing",
+      "unit": "percent",
+      "p25": 82,
+      "p50": 90,
+      "p75": 95,
+      "p90": 98,
+      "notes": "Acceptable variance typically defined as within 5% of target premium. Models trained on historical underwriter decisions may perpetuate biases."
+    },
+    "loss_ratio_improvement": {
+      "description": "Improvement in loss ratio for AI-assisted underwritten policies",
+      "unit": "percent",
+      "p25": 1,
+      "p50": 3,
+      "p75": 6,
+      "p90": 10,
+      "notes": "Measured after 12-24 months of policy term. Better risk selection and pricing accuracy drive improvement. Results vary by line of business."
+    },
+    "underwriter_capacity_increase": {
+      "description": "Increase in submissions processed per underwriter",
+      "unit": "percent",
+      "p25": 25,
+      "p50": 50,
+      "p75": 100,
+      "p90": 200,
+      "notes": "Automation of routine tasks frees underwriters for complex risks. Best results when AI handles data gathering and initial assessment."
+    }
+  }
+}

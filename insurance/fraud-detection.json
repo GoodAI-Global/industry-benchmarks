@@ -1,0 +1,54 @@
+{
+  "category": "insurance",
+  "subcategory": "fraud-detection",
+  "last_updated": "2024-12",
+  "sample_size": 28,
+  "methodology_notes": "ML-based fraud detection implementations across P&C and health insurance. Minimum 12-month deployment with documented fraud recovery data. Excludes payment fraud (card/ACH).",
+  "benchmarks": {
+    "fraud_detection_rate": {
+      "description": "Percentage of confirmed fraud cases flagged by the AI system",
+      "unit": "percent",
+      "p25": 55,
+      "p50": 72,
+      "p75": 85,
+      "p90": 93,
+      "notes": "Also known as recall or sensitivity. Measured against confirmed fraud from SIU investigations. Legacy rule-based systems typically detect 30-40% of fraud."
+    },
+    "false_positive_rate": {
+      "description": "Percentage of flagged claims that are not actually fraudulent",
+      "unit": "percent",
+      "p25": 45,
+      "p50": 28,
+      "p75": 15,
+      "p90": 8,
+      "notes": "Lower is better. High false positives create investigation backlog and customer friction. Balance with detection rate based on fraud investigation capacity."
+    },
+    "investigation_efficiency_improvement": {
+      "description": "Improvement in fraud confirmed per investigation hour",
+      "unit": "percent",
+      "p25": 25,
+      "p50": 50,
+      "p75": 100,
+      "p90": 200,
+      "notes": "Better case prioritization and evidence packaging enables SIU to focus on highest-value investigations. AI risk scoring helps triage workload."
+    },
+    "fraud_loss_reduction": {
+      "description": "Reduction in total fraud losses as percentage of premium",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 22,
+      "p75": 38,
+      "p90": 55,
+      "notes": "Industry average fraud loss is 5-10% of premium. Top performers combine detection with deterrence through faster investigation and prosecution."
+    },
+    "time_to_flag": {
+      "description": "Average time from claim submission to fraud flag",
+      "unit": "hours",
+      "p25": 72,
+      "p50": 24,
+      "p75": 4,
+      "p90": 1,
+      "notes": "Lower is better. Real-time or near-real-time flagging enables intervention before payment. Batch processing typically runs daily."
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "category": "insurance",
+  "subcategory": "claims-automation",
+  "last_updated": "2024-12",
+  "sample_size": 34,
+  "methodology_notes": "Data from P&C and health insurance claims automation implementations. Minimum 6-month production deployment processing at least 10,000 claims. Metrics exclude catastrophe surge periods.",
+  "benchmarks": {
+    "processing_time_reduction": {
+      "description": "Reduction in average time from claim submission to decision",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 80,
+      "notes": "Baseline processing times vary significantly by claim type. Auto claims typically process faster than property or liability. Medical claims have additional regulatory requirements affecting timing."
+    },
+    "straight_through_rate": {
+      "description": "Percentage of claims processed without human intervention",
+      "unit": "percent",
+      "p25": 15,
+      "p50": 35,
+      "p75": 55,
+      "p90": 75,
+      "notes": "Higher rates achieved with simpler claim types and clear policy language. Complex claims (liability, large property) typically require human review regardless of AI capability."
+    },
+    "accuracy_rate": {
+      "description": "Percentage of AI decisions matching human expert review",
+      "unit": "percent",
+      "p25": 85,
+      "p50": 92,
+      "p75": 96,
+      "p90": 99,
+      "notes": "Measured by sampling AI decisions and comparing to senior adjuster review. Regulatory requirements often mandate minimum 95% accuracy for certain claim types."
+    },
+    "cost_per_claim_reduction": {
+      "description": "Reduction in total cost to process each claim including labor, overhead, and system costs",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 25,
+      "p75": 45,
+      "p90": 60,
+      "notes": "Excludes claim payout amounts. Savings come from faster processing, reduced manual review, and lower error-related rework. Implementation costs typically recovered within 12-18 months."
+    },
+    "customer_satisfaction_improvement": {
+      "description": "Improvement in NPS or CSAT scores for claims experience",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 12,
+      "p75": 22,
+      "p90": 35,
+      "notes": "Faster processing strongly correlates with satisfaction. Self-service capabilities and proactive communication further improve scores."
+    }
+  }
+}

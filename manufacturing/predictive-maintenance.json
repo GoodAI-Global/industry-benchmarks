@@ -1,0 +1,54 @@
+{
+  "category": "manufacturing",
+  "subcategory": "predictive-maintenance",
+  "last_updated": "2024-12",
+  "sample_size": 62,
+  "methodology_notes": "Data from predictive maintenance implementations across heavy industry, discrete manufacturing, and process industries. Minimum 12-month deployment with documented before/after maintenance records.",
+  "benchmarks": {
+    "failure_prediction_accuracy": {
+      "description": "Percentage of actual failures correctly predicted within the specified lead time window",
+      "unit": "percent",
+      "p25": 65,
+      "p50": 78,
+      "p75": 88,
+      "p90": 94,
+      "notes": "Accuracy measured as true positive rate. False positives (unnecessary maintenance) tracked separately. Models typically require 6-12 months of operational data for stable predictions."
+    },
+    "false_positive_rate": {
+      "description": "Percentage of predictions that did not result in actual failure within the prediction window",
+      "unit": "percent",
+      "p25": 35,
+      "p50": 22,
+      "p75": 12,
+      "p90": 6,
+      "notes": "Lower is better. High false positive rates erode operator trust. Industry standard acceptable threshold is typically 20% or below."
+    },
+    "maintenance_cost_reduction": {
+      "description": "Reduction in total maintenance costs including parts, labor, and downtime",
+      "unit": "percent",
+      "p25": 8,
+      "p50": 18,
+      "p75": 30,
+      "p90": 45,
+      "notes": "Includes both direct costs and avoided production losses. Excludes implementation costs. Highest savings typically in industries with expensive replacement parts or high downtime costs."
+    },
+    "mean_time_between_failures_improvement": {
+      "description": "Percentage improvement in MTBF after implementing predictive maintenance",
+      "unit": "percent",
+      "p25": 12,
+      "p50": 25,
+      "p75": 40,
+      "p90": 60,
+      "notes": "Improvement driven by both earlier intervention and optimized maintenance schedules. Requires accurate failure mode identification for best results."
+    },
+    "spare_parts_inventory_reduction": {
+      "description": "Reduction in spare parts inventory value while maintaining service levels",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 15,
+      "p75": 25,
+      "p90": 35,
+      "notes": "Better failure prediction enables just-in-time parts ordering. Savings depend on lead times from suppliers and criticality of equipment."
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "category": "general",
+  "subcategory": "llm-implementation",
+  "last_updated": "2024-12",
+  "sample_size": 58,
+  "methodology_notes": "Enterprise LLM implementations including chatbots, document Q&A, content generation, and code assistance. Minimum 3-month production deployment with documented usage and performance metrics. Excludes experimental pilots.",
+  "benchmarks": {
+    "task_completion_rate": {
+      "description": "Percentage of user tasks successfully completed by the LLM system without human escalation",
+      "unit": "percent",
+      "p25": 45,
+      "p50": 65,
+      "p75": 80,
+      "p90": 90,
+      "notes": "Varies significantly by use case complexity. Simple Q&A achieves higher rates than complex reasoning tasks. RAG implementations typically outperform base models for domain-specific tasks."
+    },
+    "accuracy_with_rag": {
+      "description": "Factual accuracy rate for responses using retrieval-augmented generation",
+      "unit": "percent",
+      "p25": 78,
+      "p50": 88,
+      "p75": 94,
+      "p90": 98,
+      "notes": "Measured by human evaluation of sampled responses. Accuracy depends on document corpus quality and retrieval precision. Hallucination rate inversely correlated."
+    },
+    "user_adoption_rate": {
+      "description": "Percentage of target users actively using the LLM tool after 3 months",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 80,
+      "notes": "Strong correlation with change management investment. Tools integrated into existing workflows show higher adoption than standalone applications."
+    },
+    "time_savings_per_task": {
+      "description": "Average time saved per task compared to manual process",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 80,
+      "notes": "Measured for tasks where LLM is applicable. Does not account for tasks where LLM fails and manual fallback is required. Writing and research tasks typically show highest savings."
+    },
+    "cost_per_query": {
+      "description": "All-in cost per query including API, infrastructure, and support",
+      "unit": "dollars",
+      "p25": 0.15,
+      "p50": 0.05,
+      "p75": 0.02,
+      "p90": 0.005,
+      "notes": "Lower is better. Costs vary by model size, query complexity, and volume. Caching and fine-tuning can significantly reduce per-query costs at scale."
+    },
+    "time_to_production": {
+      "description": "Time from project start to production deployment",
+      "unit": "days",
+      "p25": 180,
+      "p50": 90,
+      "p75": 45,
+      "p90": 21,
+      "notes": "Lower is better. Security and compliance review often dominates timeline. Pre-built platforms faster than custom development. Enterprise integrations add complexity."
+    }
+  }
+}

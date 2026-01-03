@@ -1,0 +1,54 @@
+{
+  "category": "healthcare",
+  "subcategory": "document-processing",
+  "last_updated": "2024-12",
+  "sample_size": 35,
+  "methodology_notes": "AI-based document processing in healthcare administration including medical records, claims, prior authorizations, and clinical documentation. Minimum 6-month deployment with documented accuracy and throughput metrics.",
+  "benchmarks": {
+    "extraction_accuracy": {
+      "description": "Accuracy of data extraction from unstructured clinical documents",
+      "unit": "percent",
+      "p25": 88,
+      "p50": 94,
+      "p75": 97,
+      "p90": 99,
+      "notes": "Accuracy varies by document type. Typed reports perform better than handwritten notes. Structured forms outperform narrative text. Medical terminology recognition critical for accuracy."
+    },
+    "processing_time_reduction": {
+      "description": "Reduction in time to process and route healthcare documents",
+      "unit": "percent",
+      "p25": 40,
+      "p50": 65,
+      "p75": 80,
+      "p90": 92,
+      "notes": "Includes classification, extraction, and routing. Manual review queues for exceptions still required. Highest gains in high-volume, standardized document types."
+    },
+    "prior_auth_turnaround_improvement": {
+      "description": "Reduction in prior authorization processing time",
+      "unit": "percent",
+      "p25": 25,
+      "p50": 45,
+      "p75": 65,
+      "p90": 80,
+      "notes": "Critical metric for patient access to care. Automated extraction of clinical data and policy matching speeds decisions. Complex cases still require clinical review."
+    },
+    "coding_accuracy": {
+      "description": "Accuracy of AI-suggested medical codes (ICD-10, CPT) vs final coded values",
+      "unit": "percent",
+      "p25": 82,
+      "p50": 89,
+      "p75": 94,
+      "p90": 97,
+      "notes": "Measured as top suggestion matching final code. Multi-code encounters more challenging. Specialty-specific models outperform general models. Human coder review still required for billing."
+    },
+    "staff_time_reduction": {
+      "description": "Reduction in administrative staff time spent on document processing",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 75,
+      "notes": "Staff redeployed to exception handling, quality assurance, and patient communication. Full automation rare due to regulatory requirements and exception complexity."
+    }
+  }
+}

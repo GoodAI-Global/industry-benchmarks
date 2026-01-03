@@ -1,0 +1,54 @@
+{
+  "category": "manufacturing",
+  "subcategory": "quality-inspection",
+  "last_updated": "2024-12",
+  "sample_size": 38,
+  "methodology_notes": "Computer vision and ML-based quality inspection implementations in electronics, automotive, pharmaceutical, and food manufacturing. Minimum 6-month production deployment with documented defect rates.",
+  "benchmarks": {
+    "defect_detection_rate": {
+      "description": "Percentage of actual defects correctly identified by the AI system",
+      "unit": "percent",
+      "p25": 88,
+      "p50": 94,
+      "p75": 98,
+      "p90": 99.5,
+      "notes": "Also known as sensitivity or recall. Critical metric for quality-sensitive industries. Human inspectors typically achieve 80-85% on repetitive tasks."
+    },
+    "false_rejection_rate": {
+      "description": "Percentage of good products incorrectly flagged as defective",
+      "unit": "percent",
+      "p25": 8,
+      "p50": 4,
+      "p75": 1.5,
+      "p90": 0.5,
+      "notes": "Lower is better. High false rejection creates waste and rework costs. Balance with defect detection rate based on cost of escape vs cost of false rejection."
+    },
+    "inspection_speed_improvement": {
+      "description": "Multiplier improvement in inspection throughput compared to manual inspection",
+      "unit": "ratio",
+      "p25": 2,
+      "p50": 5,
+      "p75": 15,
+      "p90": 50,
+      "notes": "Speed advantage compounds with volume. Highest improvements in high-volume, simple geometry inspection. Complex assemblies may see lower speed gains."
+    },
+    "quality_escape_reduction": {
+      "description": "Reduction in defective products reaching customers",
+      "unit": "percent",
+      "p25": 40,
+      "p50": 65,
+      "p75": 85,
+      "p90": 95,
+      "notes": "Most valuable metric for customer-facing quality. Directly impacts warranty costs, returns, and brand reputation."
+    },
+    "inspector_redeployment_rate": {
+      "description": "Percentage of quality inspectors redeployed to higher-value tasks",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 45,
+      "p75": 70,
+      "p90": 90,
+      "notes": "Not a headcount reduction metric. Successful implementations redeploy inspectors to root cause analysis, training, or complex inspection tasks."
+    }
+  }
+}

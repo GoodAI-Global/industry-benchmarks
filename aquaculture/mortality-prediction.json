@@ -1,0 +1,54 @@
+{
+  "category": "aquaculture",
+  "subcategory": "mortality-prediction",
+  "last_updated": "2024-12",
+  "sample_size": 24,
+  "methodology_notes": "AI-based mortality prediction implementations in salmon, shrimp, and finfish aquaculture. Minimum 12-month deployment spanning at least one full production cycle. Data from sea cage, RAS, and pond systems.",
+  "benchmarks": {
+    "prediction_accuracy": {
+      "description": "Percentage of mortality events correctly predicted within the specified lead time",
+      "unit": "percent",
+      "p25": 70,
+      "p50": 82,
+      "p75": 90,
+      "p90": 95,
+      "notes": "Accuracy varies by species and production system. Salmon and shrimp typically have more mature models. Disease outbreaks harder to predict than environmental stress events."
+    },
+    "early_warning_hours": {
+      "description": "Average lead time before mortality event when alert is triggered",
+      "unit": "hours",
+      "p25": 12,
+      "p50": 24,
+      "p75": 48,
+      "p90": 72,
+      "notes": "Longer lead times enable intervention. Some pathogens progress faster than prediction windows allow. Environmental sensors provide earlier warning than behavior analysis alone."
+    },
+    "mortality_reduction": {
+      "description": "Reduction in overall mortality rate compared to pre-implementation baseline",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 15,
+      "p75": 25,
+      "p90": 40,
+      "notes": "Baseline mortality rates vary by species: salmon 10-15%, shrimp 20-40%, tilapia 5-10%. Reduction depends on actionable interventions available."
+    },
+    "feed_waste_reduction": {
+      "description": "Reduction in uneaten feed through better health-based feeding adjustments",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 12,
+      "p75": 20,
+      "p90": 30,
+      "notes": "Sick or stressed fish eat less. Early detection enables feeding adjustment before feed is wasted. Also improves water quality by reducing organic load."
+    },
+    "treatment_effectiveness_improvement": {
+      "description": "Improvement in survival rate when treatments are applied based on AI recommendations",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 25,
+      "p75": 40,
+      "p90": 60,
+      "notes": "Earlier intervention typically means better outcomes. AI helps optimize treatment timing and dosing. Regulatory constraints may limit treatment options."
+    }
+  }
+}

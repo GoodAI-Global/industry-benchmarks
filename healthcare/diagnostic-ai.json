@@ -1,0 +1,54 @@
+{
+  "category": "healthcare",
+  "subcategory": "diagnostic-ai",
+  "last_updated": "2024-12",
+  "sample_size": 29,
+  "methodology_notes": "AI-assisted diagnostic implementations in radiology, pathology, and clinical decision support. Minimum 6-month deployment in clinical settings with documented diagnostic accuracy data. FDA-cleared or CE-marked systems only.",
+  "benchmarks": {
+    "diagnostic_accuracy_improvement": {
+      "description": "Improvement in diagnostic accuracy when AI assists clinicians vs unassisted diagnosis",
+      "unit": "percent",
+      "p25": 3,
+      "p50": 8,
+      "p75": 15,
+      "p90": 25,
+      "notes": "Measured as improvement in sensitivity/specificity combined. AI as second reader typically shows better results than AI as primary with human override. Specialty-specific baseline accuracy varies significantly."
+    },
+    "false_negative_reduction": {
+      "description": "Reduction in missed diagnoses (false negatives) with AI assistance",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 25,
+      "p75": 45,
+      "p90": 65,
+      "notes": "Critical patient safety metric. AI excels at detecting subtle findings that may be missed in high-volume workflows. Impact greatest in screening programs."
+    },
+    "time_to_diagnosis_reduction": {
+      "description": "Reduction in time from image/test acquisition to final diagnosis",
+      "unit": "percent",
+      "p25": 15,
+      "p50": 30,
+      "p75": 50,
+      "p90": 70,
+      "notes": "AI pre-reads and prioritization accelerate workflow. Critical findings get faster attention. Routine cases may see less time savings."
+    },
+    "radiologist_productivity_improvement": {
+      "description": "Increase in studies reviewed per hour with AI assistance",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 20,
+      "p75": 35,
+      "p90": 50,
+      "notes": "Productivity gains come from AI pre-population of findings and measurements. Complex cases may take longer with AI due to additional data to review. Overall throughput typically improves."
+    },
+    "clinician_confidence_score": {
+      "description": "Improvement in clinician-reported diagnostic confidence with AI assistance",
+      "unit": "percent",
+      "p25": 8,
+      "p50": 18,
+      "p75": 30,
+      "p90": 45,
+      "notes": "Subjective metric from clinician surveys. Higher confidence correlates with faster treatment decisions and reduced unnecessary follow-up testing."
+    }
+  }
+}

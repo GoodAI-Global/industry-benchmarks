@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://goodai.com/schemas/benchmark-schema.json",
+  "title": "Enterprise AI Benchmark Schema",
+  "description": "Schema for validating Good AI benchmark data files. All benchmarks are based on real-world deployments.",
+  "type": "object",
+  "required": ["category", "subcategory", "last_updated", "sample_size", "methodology_notes", "benchmarks"],
+  "properties": {
+    "category": {
+      "type": "string",
+      "description": "Primary industry or domain category",
+      "examples": ["manufacturing", "insurance", "aquaculture", "healthcare", "general"]
+    },
+    "subcategory": {
+      "type": "string",
+      "description": "Specific use case within the category",
+      "examples": ["predictive-maintenance", "claims-automation", "mortality-prediction"]
+    },
+    "last_updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+      "description": "Last update date in YYYY-MM format"
+    },
+    "sample_size": {
+      "type": "integer",
+      "minimum": 20,
+      "description": "Number of implementations in the sample. Minimum 20 for statistical credibility."
+    },
+    "methodology_notes": {
+      "type": "string",
+      "description": "Brief notes on data collection and validation for this specific benchmark set"
+    },
+    "benchmarks": {
+      "type": "object",
+      "description": "Collection of metric benchmarks",
+      "additionalProperties": {
+        "$ref": "#/definitions/metric"
+      },
+      "minProperties": 1
+    }
+  },
+  "definitions": {
+    "metric": {
+      "type": "object",
+      "required": ["description", "unit", "p25", "p50", "p75", "p90", "notes"],
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "Human-readable description of what this metric measures"
+        },
+        "unit": {
+          "type": "string",
+          "description": "Unit of measurement",
+          "examples": ["percent", "days", "hours", "dollars", "ratio"]
+        },
+        "p25": {
+          "type": "number",
+          "description": "25th percentile - bottom quartile performance (struggling implementations)"
+        },
+        "p50": {
+          "type": "number",
+          "description": "50th percentile - median performance (typical implementations)"
+        },
+        "p75": {
+          "type": "number",
+          "description": "75th percentile - good performance (target for most organizations)"
+        },
+        "p90": {
+          "type": "number",
+          "description": "90th percentile - excellent performance (top performers)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Context, caveats, or additional information about this metric"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

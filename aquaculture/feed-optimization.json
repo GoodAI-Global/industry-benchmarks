@@ -1,0 +1,54 @@
+{
+  "category": "aquaculture",
+  "subcategory": "feed-optimization",
+  "last_updated": "2024-12",
+  "sample_size": 22,
+  "methodology_notes": "AI-based feed optimization in finfish and shrimp aquaculture. Minimum 6-month deployment with documented feed conversion data. Includes camera-based, sensor-based, and hybrid systems.",
+  "benchmarks": {
+    "fcr_improvement": {
+      "description": "Improvement in Feed Conversion Ratio (lower is better, measured as percent reduction)",
+      "unit": "percent",
+      "p25": 3,
+      "p50": 8,
+      "p75": 15,
+      "p90": 22,
+      "notes": "Baseline FCR varies significantly: salmon 1.1-1.3, tilapia 1.5-1.8, shrimp 1.4-1.8. Even small improvements have major cost impact since feed is 50-70% of production cost."
+    },
+    "feed_cost_reduction": {
+      "description": "Reduction in total feed cost per kilogram of harvested biomass",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 12,
+      "p75": 20,
+      "p90": 28,
+      "notes": "Combines FCR improvement with reduced waste and optimized feeding schedules. Does not include potential savings from bulk purchasing optimization."
+    },
+    "growth_rate_improvement": {
+      "description": "Improvement in average daily growth rate",
+      "unit": "percent",
+      "p25": 2,
+      "p50": 6,
+      "p75": 12,
+      "p90": 18,
+      "notes": "Optimal feeding improves growth without overfeeding. Better growth rates reduce time to harvest and facility utilization. Species and water temperature significantly affect baseline."
+    },
+    "feeding_labor_reduction": {
+      "description": "Reduction in labor hours dedicated to feeding operations",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 45,
+      "p75": 70,
+      "p90": 85,
+      "notes": "Automated feeding systems with AI optimization reduce manual feeding. Labor redeployed to monitoring, maintenance, and fish health tasks."
+    },
+    "waste_feed_reduction": {
+      "description": "Reduction in feed that goes uneaten and contributes to water pollution",
+      "unit": "percent",
+      "p25": 15,
+      "p50": 30,
+      "p75": 50,
+      "p90": 70,
+      "notes": "Camera and sensor systems detect feeding response in real-time. Reduced waste improves water quality and reduces environmental impact. Critical for regulatory compliance in some regions."
+    }
+  }
+}

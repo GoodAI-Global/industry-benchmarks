@@ -1,0 +1,54 @@
+{
+  "category": "aquaculture",
+  "subcategory": "water-quality-monitoring",
+  "last_updated": "2024-12",
+  "sample_size": 26,
+  "methodology_notes": "AI-enhanced water quality monitoring in RAS, sea cage, and pond aquaculture. Minimum 6-month deployment with continuous sensor data. Includes predictive and prescriptive analytics systems.",
+  "benchmarks": {
+    "anomaly_detection_accuracy": {
+      "description": "Percentage of water quality anomalies correctly identified before reaching critical thresholds",
+      "unit": "percent",
+      "p25": 75,
+      "p50": 85,
+      "p75": 93,
+      "p90": 98,
+      "notes": "Accuracy depends on sensor coverage and calibration quality. Multi-parameter analysis outperforms single-parameter monitoring. RAS systems typically achieve higher accuracy due to controlled conditions."
+    },
+    "early_warning_minutes": {
+      "description": "Average advance warning time before water quality reaches critical threshold",
+      "unit": "minutes",
+      "p25": 15,
+      "p50": 45,
+      "p75": 120,
+      "p90": 240,
+      "notes": "Critical for preventing mass mortality events. Oxygen crashes can occur in minutes; temperature and pH changes are typically slower. Alert response time must be factored into required warning time."
+    },
+    "parameter_prediction_accuracy": {
+      "description": "Accuracy of 4-hour water quality parameter predictions",
+      "unit": "percent",
+      "p25": 80,
+      "p50": 88,
+      "p75": 94,
+      "p90": 97,
+      "notes": "Measured as mean absolute percentage error for dissolved oxygen, temperature, and pH. Longer prediction windows have lower accuracy. External factors (weather, tides) affect predictability."
+    },
+    "intervention_reduction": {
+      "description": "Reduction in emergency interventions (water exchanges, aeration, treatments)",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 80,
+      "notes": "Proactive management prevents emergencies. Reduced interventions lower stress on fish and operational costs. Some interventions cannot be avoided (equipment failure, extreme weather)."
+    },
+    "sensor_maintenance_optimization": {
+      "description": "Improvement in sensor uptime through predictive maintenance",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 15,
+      "p75": 25,
+      "p90": 40,
+      "notes": "AI detects sensor drift and calibration issues before failure. Planned maintenance during low-risk periods. Critical sensors require redundancy regardless of maintenance optimization."
+    }
+  }
+}

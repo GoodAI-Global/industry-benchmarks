@@ -1,0 +1,63 @@
+{
+  "category": "general",
+  "subcategory": "computer-vision",
+  "last_updated": "2024-12",
+  "sample_size": 44,
+  "methodology_notes": "Enterprise computer vision implementations across object detection, classification, OCR, and video analytics. Minimum 6-month production deployment with documented accuracy and performance metrics.",
+  "benchmarks": {
+    "model_accuracy": {
+      "description": "Production model accuracy on held-out test data matching deployment distribution",
+      "unit": "percent",
+      "p25": 85,
+      "p50": 92,
+      "p75": 96,
+      "p90": 99,
+      "notes": "Accuracy metric varies by task (mAP for detection, F1 for classification). Production accuracy typically 5-15% lower than lab testing due to domain shift. Continuous retraining required to maintain accuracy."
+    },
+    "inference_latency": {
+      "description": "P95 inference latency for production workloads",
+      "unit": "milliseconds",
+      "p25": 500,
+      "p50": 150,
+      "p75": 50,
+      "p90": 15,
+      "notes": "Lower is better. Latency requirements vary by use case. Real-time video requires <100ms; batch processing tolerates seconds. Edge deployment typically faster than cloud."
+    },
+    "edge_deployment_success": {
+      "description": "Percentage of models successfully deployed to edge devices without accuracy degradation",
+      "unit": "percent",
+      "p25": 60,
+      "p50": 78,
+      "p75": 90,
+      "p90": 97,
+      "notes": "Model optimization (quantization, pruning) required for most edge deployments. Complex models may not fit edge constraints. Testing on target hardware essential."
+    },
+    "data_labeling_efficiency": {
+      "description": "Reduction in labeling time through active learning and pre-labeling",
+      "unit": "percent",
+      "p25": 30,
+      "p50": 50,
+      "p75": 70,
+      "p90": 85,
+      "notes": "AI-assisted labeling becomes more efficient as models improve. Human review still required for quality. Active learning prioritizes high-value samples."
+    },
+    "model_drift_detection_time": {
+      "description": "Average time to detect significant model performance degradation",
+      "unit": "hours",
+      "p25": 168,
+      "p50": 48,
+      "p75": 12,
+      "p90": 2,
+      "notes": "Lower is better. Continuous monitoring essential for production systems. Ground truth availability affects detection speed. Automated alerts enable faster response."
+    },
+    "time_to_production": {
+      "description": "Time from project initiation to production deployment",
+      "unit": "days",
+      "p25": 180,
+      "p50": 120,
+      "p75": 60,
+      "p90": 30,
+      "notes": "Lower is better. Data collection and labeling often the longest phase. Transfer learning and pre-trained models accelerate development. Integration complexity adds time."
+    }
+  }
+}

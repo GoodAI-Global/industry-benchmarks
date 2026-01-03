@@ -1,0 +1,45 @@
+{
+  "category": "manufacturing",
+  "subcategory": "oee-improvement",
+  "last_updated": "2024-12",
+  "sample_size": 47,
+  "methodology_notes": "Data collected from discrete and process manufacturing implementations with minimum 6-month production deployment. OEE calculations standardized using SEMI E10 methodology where applicable.",
+  "benchmarks": {
+    "oee_improvement_percent": {
+      "description": "Percentage point improvement in Overall Equipment Effectiveness after AI implementation",
+      "unit": "percent",
+      "p25": 3,
+      "p50": 8,
+      "p75": 15,
+      "p90": 25,
+      "notes": "Baseline OEE varies significantly by industry. Semiconductor fabs typically start at 70-85%, while food processing may start at 40-60%. Higher baseline typically correlates with smaller improvement potential."
+    },
+    "unplanned_downtime_reduction": {
+      "description": "Reduction in unplanned downtime hours compared to pre-implementation baseline",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 25,
+      "p75": 45,
+      "p90": 65,
+      "notes": "Measured as reduction in mean time to failure events. Excludes planned maintenance and changeover time. Strong correlation with data quality and sensor coverage."
+    },
+    "time_to_value_days": {
+      "description": "Days from deployment start to measurable OEE improvement",
+      "unit": "days",
+      "p25": 120,
+      "p50": 60,
+      "p75": 30,
+      "p90": 14,
+      "notes": "Lower is better. Organizations with existing data infrastructure and clear success metrics achieve faster time to value. Greenfield sensor deployments typically add 60-90 days."
+    },
+    "prediction_lead_time_hours": {
+      "description": "Average advance warning time before predicted equipment failure",
+      "unit": "hours",
+      "p25": 2,
+      "p50": 8,
+      "p75": 24,
+      "p90": 72,
+      "notes": "Longer lead times enable better maintenance scheduling but require more sophisticated models and higher quality historical data. Critical equipment typically requires minimum 4-hour lead time for actionability."
+    }
+  }
+}
