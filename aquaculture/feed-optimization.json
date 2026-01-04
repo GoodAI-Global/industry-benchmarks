@@ -3,7 +3,7 @@
   "subcategory": "feed-optimization",
   "last_updated": "2024-12",
   "sample_size": 22,
-  "methodology_notes": "AI-based feed optimization in finfish and shrimp aquaculture. Minimum 6-month deployment with documented feed conversion data. Includes camera-based, sensor-based, and hybrid systems.",
+  "methodology_notes": "AI-based feed optimization in finfish and shrimp aquaculture. Minimum 6-month deployment with documented feed conversion data. Includes camera-based, sensor-based, and hybrid systems. Note: Aquaculture AI is an emerging domain with fewer production deployments than mature industries; sample size meets minimum threshold but confidence intervals are wider.",
   "benchmarks": {
     "fcr_improvement": {
       "description": "Improvement in Feed Conversion Ratio (lower is better, measured as percent reduction)",
