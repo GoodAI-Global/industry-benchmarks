@@ -115,12 +115,13 @@ Common units are standardized across all benchmark files:
 
 | Unit | Definition |
 |------|------------|
-| `percent` | Percentage points (0-100 scale) |
+| `percent` | Percentage points or percentage change. For rates (accuracy, detection rate), values are 0-100. For improvements/reductions, values may exceed 100 (e.g., 200% = 3x original). |
 | `days` | Calendar days |
 | `hours` | Clock hours |
 | `minutes` | Clock minutes |
 | `dollars` | US dollars (converted at time of measurement) |
 | `ratio` | Dimensionless ratio (e.g., 2x, 5x) |
+| `milliseconds` | Milliseconds (used for latency metrics) |
 
 ### Metric Definitions
 
