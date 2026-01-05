@@ -30,3 +30,19 @@ htmlcov/
 *.tmp
 *.temp
 *.log
+
+# Security - sensitive files
+.env
+.env.*
+*.env
+credentials
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+config/secrets/
+.secrets/

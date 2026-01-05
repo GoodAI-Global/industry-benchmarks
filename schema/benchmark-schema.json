@@ -95,6 +95,12 @@
         "notes": {
           "type": "string",
           "description": "Context, caveats, or additional information about this metric"
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["higher_is_better", "lower_is_better"],
+          "default": "higher_is_better",
+          "description": "Indicates whether higher or lower values represent better performance. Defaults to higher_is_better."
         }
       },
       "additionalProperties": false

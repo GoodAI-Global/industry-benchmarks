@@ -26,6 +26,7 @@
       "p50": 28,
       "p75": 15,
       "p90": 8,
+      "direction": "lower_is_better",
       "notes": "Lower is better. High false positives create investigation backlog and customer friction. Balance with detection rate based on fraud investigation capacity."
     },
     "investigation_efficiency_improvement": {
@@ -53,6 +54,7 @@
       "p50": 24,
       "p75": 4,
       "p90": 1,
+      "direction": "lower_is_better",
       "notes": "Lower is better. Real-time or near-real-time flagging enables intervention before payment. Batch processing typically runs daily."
     }
   }

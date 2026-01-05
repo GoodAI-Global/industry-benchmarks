@@ -26,6 +26,7 @@
       "p50": 4,
       "p75": 1.5,
       "p90": 0.5,
+      "direction": "lower_is_better",
       "notes": "Lower is better. High false rejection creates waste and rework costs. Balance with defect detection rate based on cost of escape vs cost of false rejection."
     },
     "inspection_speed_improvement": {

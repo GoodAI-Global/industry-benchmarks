@@ -26,6 +26,7 @@
       "p50": 22,
       "p75": 12,
       "p90": 6,
+      "direction": "lower_is_better",
       "notes": "Lower is better. High false positive rates erode operator trust. Industry standard acceptable threshold is typically 20% or below."
     },
     "maintenance_cost_reduction": {

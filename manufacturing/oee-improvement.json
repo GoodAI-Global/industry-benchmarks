@@ -35,6 +35,7 @@
       "p50": 60,
       "p75": 30,
       "p90": 14,
+      "direction": "lower_is_better",
       "notes": "Lower is better. Organizations with existing data infrastructure and clear success metrics achieve faster time to value. Greenfield sensor deployments typically add 60-90 days."
     },
     "prediction_lead_time_hours": {

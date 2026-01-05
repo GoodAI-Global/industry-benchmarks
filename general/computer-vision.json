@@ -26,6 +26,7 @@
       "p50": 150,
       "p75": 50,
       "p90": 15,
+      "direction": "lower_is_better",
       "notes": "Lower is better. Latency requirements vary by use case. Real-time video requires <100ms; batch processing tolerates seconds. Edge deployment typically faster than cloud."
     },
     "edge_deployment_success": {
@@ -53,6 +54,7 @@
       "p50": 48,
       "p75": 12,
       "p90": 2,
+      "direction": "lower_is_better",
       "notes": "Lower is better. Continuous monitoring essential for production systems. Ground truth availability affects detection speed. Automated alerts enable faster response."
     },
     "time_to_production": {
@@ -62,6 +64,7 @@
       "p50": 120,
       "p75": 60,
       "p90": 30,
+      "direction": "lower_is_better",
       "notes": "Lower is better. Data collection and labeling often the longest phase. Transfer learning and pre-trained models accelerate development. Integration complexity adds time."
     }
   }
