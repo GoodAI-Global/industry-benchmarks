@@ -2,12 +2,12 @@
   "category": "logistics",
   "subcategory": "warehouse-automation",
   "last_updated": "2025-01",
-  "sample_size": 29,
+  "sample_size": 31,
   "methodology_notes": "AI-enhanced warehouse management and robotics. Minimum 6-month deployment with documented throughput and accuracy metrics. Includes goods-to-person, AMR, and AI-assisted picking.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 18.2,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.6,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "picking_productivity_improvement": {

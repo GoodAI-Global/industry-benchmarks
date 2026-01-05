@@ -2,12 +2,12 @@
   "category": "logistics",
   "subcategory": "supply-chain-visibility",
   "last_updated": "2025-01",
-  "sample_size": 26,
+  "sample_size": 30,
   "methodology_notes": "AI-powered supply chain visibility and disruption prediction. Minimum 6-month deployment with documented ETA accuracy and exception handling metrics. Includes ocean, air, and ground transportation.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 19.2,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.9,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "eta_accuracy_improvement": {

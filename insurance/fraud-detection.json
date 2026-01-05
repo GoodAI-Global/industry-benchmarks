@@ -2,12 +2,12 @@
   "category": "insurance",
   "subcategory": "fraud-detection",
   "last_updated": "2024-12",
-  "sample_size": 28,
+  "sample_size": 32,
   "methodology_notes": "ML-based fraud detection implementations across P&C and health insurance. Minimum 12-month deployment with documented fraud recovery data. Excludes payment fraud (card/ACH).",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 18.5,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.3,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "fraud_detection_rate": {

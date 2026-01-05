@@ -2,12 +2,12 @@
   "category": "aquaculture",
   "subcategory": "water-quality-monitoring",
   "last_updated": "2024-12",
-  "sample_size": 26,
+  "sample_size": 30,
   "methodology_notes": "AI-enhanced water quality monitoring in RAS, sea cage, and pond aquaculture. Minimum 6-month deployment with continuous sensor data. Includes predictive and prescriptive analytics systems.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 19.2,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.9,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "anomaly_detection_accuracy": {

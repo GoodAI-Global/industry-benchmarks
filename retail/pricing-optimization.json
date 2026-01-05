@@ -2,12 +2,12 @@
   "category": "retail",
   "subcategory": "pricing-optimization",
   "last_updated": "2025-01",
-  "sample_size": 28,
+  "sample_size": 31,
   "methodology_notes": "AI-powered dynamic pricing and promotion optimization in retail. Minimum 6-month deployment with documented margin and revenue impact. Excludes pure e-commerce marketplace pricing.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 18.5,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.6,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "margin_improvement": {

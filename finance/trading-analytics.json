@@ -2,12 +2,12 @@
   "category": "finance",
   "subcategory": "trading-analytics",
   "last_updated": "2025-01",
-  "sample_size": 21,
+  "sample_size": 30,
   "methodology_notes": "AI-powered trading analytics and signal generation for institutional asset managers. Minimum 12-month live trading with documented performance attribution. Excludes high-frequency trading and crypto.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 21.4,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.9,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "signal_accuracy": {

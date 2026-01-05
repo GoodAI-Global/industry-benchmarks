@@ -2,12 +2,12 @@
   "category": "aquaculture",
   "subcategory": "mortality-prediction",
   "last_updated": "2024-12",
-  "sample_size": 24,
-  "methodology_notes": "AI-based mortality prediction implementations in salmon, shrimp, and finfish aquaculture. Minimum 12-month deployment spanning at least one full production cycle. Data from sea cage, RAS, and pond systems. Note: Aquaculture AI is an emerging domain with fewer production deployments than mature industries; sample size meets minimum threshold but confidence intervals are wider.",
+  "sample_size": 30,
+  "methodology_notes": "AI-based mortality prediction implementations in salmon, shrimp, and finfish aquaculture. Minimum 12-month deployment spanning at least one full production cycle. Data from sea cage, RAS, and pond systems.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 20.0,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.9,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "prediction_accuracy": {

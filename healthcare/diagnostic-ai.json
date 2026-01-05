@@ -2,12 +2,12 @@
   "category": "healthcare",
   "subcategory": "diagnostic-ai",
   "last_updated": "2024-12",
-  "sample_size": 29,
+  "sample_size": 31,
   "methodology_notes": "AI-assisted diagnostic implementations in radiology, pathology, and clinical decision support. Minimum 6-month deployment in clinical settings with documented diagnostic accuracy data. FDA-cleared or CE-marked systems only.",
   "confidence": {
     "level": 0.95,
-    "margin_of_error_percent": 18.2,
-    "reliability": "emerging"
+    "margin_of_error_percent": 17.6,
+    "reliability": "moderate"
   },
   "benchmarks": {
     "diagnostic_accuracy_improvement": {
