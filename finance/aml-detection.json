@@ -1,0 +1,59 @@
+{
+  "category": "finance",
+  "subcategory": "aml-detection",
+  "last_updated": "2025-01",
+  "sample_size": 25,
+  "methodology_notes": "AI-enhanced Anti-Money Laundering detection in banking and payments. Minimum 12-month deployment with documented SAR filing and investigation metrics. Regulated financial institutions only.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 19.6,
+    "reliability": "emerging"
+  },
+  "benchmarks": {
+    "false_positive_reduction": {
+      "description": "Reduction in false positive alerts requiring investigation",
+      "unit": "percent",
+      "p25": 30,
+      "p50": 50,
+      "p75": 70,
+      "p90": 85,
+      "notes": "Critical metric as false positives drive investigation costs. Regulators require maintained or improved detection rates when reducing alerts."
+    },
+    "sar_conversion_rate_improvement": {
+      "description": "Improvement in percentage of alerts resulting in SAR filings",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 45,
+      "p75": 80,
+      "p90": 150,
+      "notes": "Higher conversion indicates better alert quality. Baseline rates typically 2-10% depending on institution and alert type."
+    },
+    "investigation_time_reduction": {
+      "description": "Reduction in average time to investigate and disposition an alert",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 35,
+      "p75": 55,
+      "p90": 70,
+      "notes": "AI-generated evidence packages and risk explanations speed investigation. Complex cases still require senior analyst review."
+    },
+    "detection_rate_improvement": {
+      "description": "Improvement in detection of confirmed money laundering activity",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 25,
+      "p75": 45,
+      "p90": 70,
+      "notes": "Measured through look-back studies and regulatory exam findings. Network analysis and behavioral models outperform rule-based approaches."
+    },
+    "cost_per_alert_reduction": {
+      "description": "Reduction in total cost to process each AML alert",
+      "unit": "percent",
+      "p25": 25,
+      "p50": 45,
+      "p75": 65,
+      "p90": 80,
+      "notes": "Combines fewer alerts with faster investigation. Does not include regulatory fines or remediation costs."
+    }
+  }
+}

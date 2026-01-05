@@ -1,0 +1,59 @@
+{
+  "category": "finance",
+  "subcategory": "trading-analytics",
+  "last_updated": "2025-01",
+  "sample_size": 21,
+  "methodology_notes": "AI-powered trading analytics and signal generation for institutional asset managers. Minimum 12-month live trading with documented performance attribution. Excludes high-frequency trading and crypto.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 21.4,
+    "reliability": "emerging"
+  },
+  "benchmarks": {
+    "signal_accuracy": {
+      "description": "Percentage of AI-generated signals that produce positive returns over holding period",
+      "unit": "percent",
+      "p25": 52,
+      "p50": 55,
+      "p75": 58,
+      "p90": 62,
+      "notes": "Even small improvements above 50% are significant at scale. Signal decay requires continuous model updates. Transaction costs affect net profitability."
+    },
+    "alpha_generation": {
+      "description": "Annual risk-adjusted excess return (alpha) attributed to AI signals",
+      "unit": "percent",
+      "p25": 0.3,
+      "p50": 0.8,
+      "p75": 1.5,
+      "p90": 2.5,
+      "notes": "Measured after transaction costs and fees. Alpha attribution is challenging in multi-factor strategies. Market regime affects performance."
+    },
+    "research_efficiency_improvement": {
+      "description": "Improvement in analyst productivity for research coverage",
+      "unit": "percent",
+      "p25": 30,
+      "p50": 60,
+      "p75": 100,
+      "p90": 180,
+      "notes": "AI assists with data aggregation, sentiment analysis, and report generation. Analysts reallocated to higher-value judgment tasks."
+    },
+    "risk_detection_lead_time": {
+      "description": "Average advance warning time for portfolio risk events",
+      "unit": "hours",
+      "p25": 4,
+      "p50": 12,
+      "p75": 36,
+      "p90": 72,
+      "notes": "Includes tail risk events, correlation breakdowns, and liquidity stress. Earlier detection enables position adjustment or hedging."
+    },
+    "execution_cost_reduction": {
+      "description": "Reduction in market impact and trading costs through AI-optimized execution",
+      "unit": "percent",
+      "p25": 8,
+      "p50": 15,
+      "p75": 25,
+      "p90": 40,
+      "notes": "Applies to large orders requiring algorithmic execution. Impact varies by asset class liquidity and order size."
+    }
+  }
+}

@@ -4,6 +4,11 @@
   "last_updated": "2024-12",
   "sample_size": 31,
   "methodology_notes": "AI-assisted underwriting implementations in commercial and personal lines. Minimum 6-month production deployment. Metrics from new business and renewal underwriting combined.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 17.6,
+    "reliability": "moderate"
+  },
   "benchmarks": {
     "decision_time_reduction": {
       "description": "Reduction in average time from submission to underwriting decision",

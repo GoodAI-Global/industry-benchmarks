@@ -9,7 +9,7 @@
     "category": {
       "type": "string",
       "description": "Primary industry or domain category",
-      "examples": ["manufacturing", "insurance", "aquaculture", "healthcare", "general"]
+      "examples": ["manufacturing", "insurance", "aquaculture", "healthcare", "general", "finance", "retail", "logistics"]
     },
     "subcategory": {
       "type": "string",
@@ -29,6 +29,29 @@
     "methodology_notes": {
       "type": "string",
       "description": "Brief notes on data collection and validation for this specific benchmark set"
+    },
+    "confidence": {
+      "type": "object",
+      "description": "Statistical confidence information based on sample size",
+      "properties": {
+        "level": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Confidence level (e.g., 0.95 for 95% confidence)"
+        },
+        "margin_of_error_percent": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Estimated margin of error as percentage points (±)"
+        },
+        "reliability": {
+          "type": "string",
+          "enum": ["high", "moderate", "emerging"],
+          "description": "Qualitative reliability rating based on sample size and data maturity"
+        }
+      },
+      "required": ["level", "margin_of_error_percent", "reliability"]
     },
     "benchmarks": {
       "type": "object",

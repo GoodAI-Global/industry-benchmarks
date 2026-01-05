@@ -4,6 +4,11 @@
   "last_updated": "2024-12",
   "sample_size": 58,
   "methodology_notes": "Enterprise LLM implementations including chatbots, document Q&A, content generation, and code assistance. Minimum 3-month production deployment with documented usage and performance metrics. Excludes experimental pilots.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 12.9,
+    "reliability": "high"
+  },
   "benchmarks": {
     "task_completion_rate": {
       "description": "Percentage of user tasks successfully completed by the LLM system without human escalation",

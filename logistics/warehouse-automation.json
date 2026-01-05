@@ -1,0 +1,59 @@
+{
+  "category": "logistics",
+  "subcategory": "warehouse-automation",
+  "last_updated": "2025-01",
+  "sample_size": 29,
+  "methodology_notes": "AI-enhanced warehouse management and robotics. Minimum 6-month deployment with documented throughput and accuracy metrics. Includes goods-to-person, AMR, and AI-assisted picking.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 18.2,
+    "reliability": "emerging"
+  },
+  "benchmarks": {
+    "picking_productivity_improvement": {
+      "description": "Improvement in picks per labor hour",
+      "unit": "percent",
+      "p25": 25,
+      "p50": 50,
+      "p75": 100,
+      "p90": 200,
+      "notes": "Varies significantly by automation level. Goods-to-person typically 100-200%, AI-assisted manual picking 25-50%. SKU mix and order profile affect results."
+    },
+    "picking_accuracy_improvement": {
+      "description": "Reduction in picking errors",
+      "unit": "percent",
+      "p25": 40,
+      "p50": 65,
+      "p75": 85,
+      "p90": 95,
+      "notes": "Vision verification and guided picking reduce errors. Baseline error rates typically 0.5-2%. Errors per million a better metric at scale."
+    },
+    "space_utilization_improvement": {
+      "description": "Improvement in storage density and space utilization",
+      "unit": "percent",
+      "p25": 15,
+      "p50": 30,
+      "p75": 50,
+      "p90": 80,
+      "notes": "AI slotting optimization and high-density storage systems. Cube utilization improvements reduce facility footprint needs."
+    },
+    "labor_cost_reduction": {
+      "description": "Reduction in warehouse labor cost per order",
+      "unit": "percent",
+      "p25": 15,
+      "p50": 30,
+      "p75": 50,
+      "p90": 70,
+      "notes": "Combines productivity improvement and labor redeployment. Full automation targets 70-90% reduction but requires significant capital investment."
+    },
+    "order_cycle_time_reduction": {
+      "description": "Reduction in time from order receipt to ship-ready",
+      "unit": "percent",
+      "p25": 20,
+      "p50": 40,
+      "p75": 60,
+      "p90": 80,
+      "notes": "Critical for same-day and next-day fulfillment. Bottleneck typically shifts to packing and shipping prep."
+    }
+  }
+}

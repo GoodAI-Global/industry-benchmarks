@@ -1,0 +1,59 @@
+{
+  "category": "retail",
+  "subcategory": "demand-forecasting",
+  "last_updated": "2025-01",
+  "sample_size": 38,
+  "methodology_notes": "ML-based demand forecasting in retail and CPG. Minimum 12-month deployment covering multiple seasonal cycles. Includes grocery, fashion, electronics, and general merchandise.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 15.9,
+    "reliability": "moderate"
+  },
+  "benchmarks": {
+    "forecast_accuracy_improvement": {
+      "description": "Improvement in Mean Absolute Percentage Error (MAPE) vs baseline forecasting",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 22,
+      "p75": 35,
+      "p90": 50,
+      "notes": "Baseline accuracy varies by category volatility. Fashion 60-70% baseline, grocery staples 85-95%. Higher improvement potential in promotions and new products."
+    },
+    "stockout_reduction": {
+      "description": "Reduction in out-of-stock events at shelf level",
+      "unit": "percent",
+      "p25": 15,
+      "p50": 30,
+      "p75": 50,
+      "p90": 70,
+      "notes": "Stockouts driven by both forecast error and execution issues. AI impact limited by supply chain constraints and lead times."
+    },
+    "inventory_reduction": {
+      "description": "Reduction in average inventory levels while maintaining service levels",
+      "unit": "percent",
+      "p25": 5,
+      "p50": 12,
+      "p75": 20,
+      "p90": 30,
+      "notes": "Safety stock reduction enabled by more accurate forecasts. Working capital benefit significant for large retailers."
+    },
+    "markdown_reduction": {
+      "description": "Reduction in markdown and clearance losses",
+      "unit": "percent",
+      "p25": 8,
+      "p50": 18,
+      "p75": 30,
+      "p90": 45,
+      "notes": "Better forecasts prevent over-buying. Most impactful for seasonal and fashion merchandise. Does not include promotional markdown optimization."
+    },
+    "planner_productivity_improvement": {
+      "description": "Improvement in SKU coverage per demand planner",
+      "unit": "percent",
+      "p25": 30,
+      "p50": 60,
+      "p75": 100,
+      "p90": 200,
+      "notes": "AI handles routine forecasts, planners focus on exceptions and new products. May enable team right-sizing or coverage expansion."
+    }
+  }
+}

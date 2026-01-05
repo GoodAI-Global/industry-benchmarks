@@ -1,0 +1,59 @@
+{
+  "category": "retail",
+  "subcategory": "pricing-optimization",
+  "last_updated": "2025-01",
+  "sample_size": 28,
+  "methodology_notes": "AI-powered dynamic pricing and promotion optimization in retail. Minimum 6-month deployment with documented margin and revenue impact. Excludes pure e-commerce marketplace pricing.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 18.5,
+    "reliability": "emerging"
+  },
+  "benchmarks": {
+    "margin_improvement": {
+      "description": "Improvement in gross margin percentage from optimized pricing",
+      "unit": "percent",
+      "p25": 0.5,
+      "p50": 1.2,
+      "p75": 2.5,
+      "p90": 4.0,
+      "notes": "Measured as percentage points of margin improvement. Even small improvements are significant at scale. Competitive constraints limit upside in commoditized categories."
+    },
+    "revenue_lift": {
+      "description": "Increase in revenue from pricing optimization vs control",
+      "unit": "percent",
+      "p25": 1,
+      "p50": 3,
+      "p75": 5,
+      "p90": 8,
+      "notes": "Measured through A/B testing or matched store analysis. Elasticity-based pricing captures demand that would be lost to competitors."
+    },
+    "promotion_roi_improvement": {
+      "description": "Improvement in return on promotional investment",
+      "unit": "percent",
+      "p25": 10,
+      "p50": 25,
+      "p75": 45,
+      "p90": 70,
+      "notes": "Better targeting of promotions to responsive products and customers. Reduces wasteful discounting on items that would sell anyway."
+    },
+    "price_change_velocity": {
+      "description": "Improvement in speed from price decision to shelf execution",
+      "unit": "percent",
+      "p25": 40,
+      "p50": 65,
+      "p75": 85,
+      "p90": 95,
+      "notes": "Automated approval workflows and electronic shelf labels enable faster execution. Physical label changes remain bottleneck for some retailers."
+    },
+    "competitive_response_time": {
+      "description": "Reduction in time to respond to competitor price changes",
+      "unit": "percent",
+      "p25": 50,
+      "p50": 70,
+      "p75": 85,
+      "p90": 95,
+      "notes": "Automated competitive monitoring and rule-based responses. Strategic items may still require human review."
+    }
+  }
+}

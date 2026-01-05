@@ -1,0 +1,487 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-01",
+  "description": "ROI calculation models for enterprise AI implementations. Use with benchmark data to estimate expected returns.",
+  "usage_notes": "All formulas assume inputs in consistent units. Multiply percentile values by your baseline metrics. Results are estimates based on industry benchmarks.",
+  "calculators": {
+    "manufacturing": {
+      "predictive_maintenance": {
+        "name": "Predictive Maintenance ROI",
+        "description": "Calculate expected ROI from AI-based predictive maintenance",
+        "inputs": {
+          "annual_maintenance_cost": {
+            "description": "Current annual maintenance spend (labor + parts + downtime)",
+            "unit": "dollars",
+            "example": 5000000
+          },
+          "annual_unplanned_downtime_hours": {
+            "description": "Hours of unplanned downtime per year",
+            "unit": "hours",
+            "example": 500
+          },
+          "downtime_cost_per_hour": {
+            "description": "Cost per hour of unplanned downtime",
+            "unit": "dollars",
+            "example": 10000
+          },
+          "implementation_cost": {
+            "description": "One-time implementation cost (software, sensors, integration)",
+            "unit": "dollars",
+            "example": 500000
+          },
+          "annual_operating_cost": {
+            "description": "Annual cost to operate the AI system",
+            "unit": "dollars",
+            "example": 100000
+          }
+        },
+        "formulas": {
+          "maintenance_savings": "annual_maintenance_cost * (maintenance_cost_reduction_percent / 100)",
+          "downtime_savings": "annual_unplanned_downtime_hours * downtime_cost_per_hour * (unplanned_downtime_reduction_percent / 100)",
+          "total_annual_benefit": "maintenance_savings + downtime_savings",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "maintenance_cost_reduction_percent": "manufacturing/predictive-maintenance.json → maintenance_cost_reduction",
+          "unplanned_downtime_reduction_percent": "manufacturing/oee-improvement.json → unplanned_downtime_reduction"
+        },
+        "example_calculation": {
+          "inputs": {
+            "annual_maintenance_cost": 5000000,
+            "annual_unplanned_downtime_hours": 500,
+            "downtime_cost_per_hour": 10000,
+            "implementation_cost": 500000,
+            "annual_operating_cost": 100000
+          },
+          "using_p50_benchmarks": {
+            "maintenance_cost_reduction_percent": 18,
+            "unplanned_downtime_reduction_percent": 25,
+            "maintenance_savings": 900000,
+            "downtime_savings": 1250000,
+            "total_annual_benefit": 2150000,
+            "net_annual_benefit": 2050000,
+            "payback_months": 2.9,
+            "three_year_roi": 1130
+          }
+        }
+      },
+      "quality_inspection": {
+        "name": "Quality Inspection AI ROI",
+        "description": "Calculate expected ROI from automated quality inspection",
+        "inputs": {
+          "annual_inspection_labor_cost": {
+            "description": "Annual cost of manual inspection labor",
+            "unit": "dollars",
+            "example": 800000
+          },
+          "annual_quality_escape_cost": {
+            "description": "Annual cost of defects reaching customers (warranty, returns, reputation)",
+            "unit": "dollars",
+            "example": 2000000
+          },
+          "annual_false_rejection_cost": {
+            "description": "Annual cost of incorrectly rejected good products",
+            "unit": "dollars",
+            "example": 500000
+          },
+          "implementation_cost": {
+            "description": "One-time cost (cameras, software, integration)",
+            "unit": "dollars",
+            "example": 400000
+          },
+          "annual_operating_cost": {
+            "description": "Annual operating cost",
+            "unit": "dollars",
+            "example": 80000
+          }
+        },
+        "formulas": {
+          "labor_redeployment_savings": "annual_inspection_labor_cost * (inspector_redeployment_rate_percent / 100)",
+          "quality_escape_savings": "annual_quality_escape_cost * (quality_escape_reduction_percent / 100)",
+          "false_rejection_savings": "annual_false_rejection_cost * (1 - (new_false_rejection_rate / baseline_false_rejection_rate))",
+          "total_annual_benefit": "labor_redeployment_savings + quality_escape_savings + false_rejection_savings",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "inspector_redeployment_rate_percent": "manufacturing/quality-inspection.json → inspector_redeployment_rate",
+          "quality_escape_reduction_percent": "manufacturing/quality-inspection.json → quality_escape_reduction"
+        }
+      }
+    },
+    "insurance": {
+      "claims_automation": {
+        "name": "Claims Automation ROI",
+        "description": "Calculate expected ROI from AI-powered claims processing",
+        "inputs": {
+          "annual_claims_volume": {
+            "description": "Number of claims processed per year",
+            "unit": "count",
+            "example": 500000
+          },
+          "current_cost_per_claim": {
+            "description": "Current average cost to process a claim",
+            "unit": "dollars",
+            "example": 150
+          },
+          "average_claim_value": {
+            "description": "Average claim payout amount",
+            "unit": "dollars",
+            "example": 5000
+          },
+          "current_processing_days": {
+            "description": "Current average days to process a claim",
+            "unit": "days",
+            "example": 14
+          },
+          "implementation_cost": {
+            "description": "One-time implementation cost",
+            "unit": "dollars",
+            "example": 2000000
+          },
+          "annual_operating_cost": {
+            "description": "Annual platform and maintenance cost",
+            "unit": "dollars",
+            "example": 400000
+          }
+        },
+        "formulas": {
+          "processing_cost_savings": "annual_claims_volume * current_cost_per_claim * (cost_per_claim_reduction_percent / 100)",
+          "float_benefit": "annual_claims_volume * average_claim_value * (processing_time_reduction_percent / 100) * (current_processing_days / 365) * 0.05",
+          "total_annual_benefit": "processing_cost_savings + float_benefit",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "cost_per_claim_reduction_percent": "insurance/claims-automation.json → cost_per_claim_reduction",
+          "processing_time_reduction_percent": "insurance/claims-automation.json → processing_time_reduction",
+          "straight_through_rate_percent": "insurance/claims-automation.json → straight_through_rate"
+        },
+        "example_calculation": {
+          "inputs": {
+            "annual_claims_volume": 500000,
+            "current_cost_per_claim": 150,
+            "average_claim_value": 5000,
+            "current_processing_days": 14,
+            "implementation_cost": 2000000,
+            "annual_operating_cost": 400000
+          },
+          "using_p50_benchmarks": {
+            "cost_per_claim_reduction_percent": 25,
+            "processing_time_reduction_percent": 40,
+            "processing_cost_savings": 18750000,
+            "float_benefit": 1917808,
+            "total_annual_benefit": 20667808,
+            "net_annual_benefit": 20267808,
+            "payback_months": 1.2,
+            "three_year_roi": 2940
+          }
+        }
+      },
+      "fraud_detection": {
+        "name": "Fraud Detection ROI",
+        "description": "Calculate expected ROI from AI-powered fraud detection",
+        "inputs": {
+          "annual_premium_volume": {
+            "description": "Total annual premium written",
+            "unit": "dollars",
+            "example": 500000000
+          },
+          "current_fraud_loss_rate": {
+            "description": "Current fraud losses as percentage of premium",
+            "unit": "percent",
+            "example": 7
+          },
+          "annual_siu_cost": {
+            "description": "Annual Special Investigations Unit cost",
+            "unit": "dollars",
+            "example": 2000000
+          },
+          "implementation_cost": {
+            "description": "One-time implementation cost",
+            "unit": "dollars",
+            "example": 1500000
+          },
+          "annual_operating_cost": {
+            "description": "Annual platform cost",
+            "unit": "dollars",
+            "example": 300000
+          }
+        },
+        "formulas": {
+          "current_fraud_losses": "annual_premium_volume * (current_fraud_loss_rate / 100)",
+          "fraud_savings": "current_fraud_losses * (fraud_loss_reduction_percent / 100)",
+          "siu_efficiency_savings": "annual_siu_cost * (investigation_efficiency_improvement_percent / 200)",
+          "total_annual_benefit": "fraud_savings + siu_efficiency_savings",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "fraud_loss_reduction_percent": "insurance/fraud-detection.json → fraud_loss_reduction",
+          "investigation_efficiency_improvement_percent": "insurance/fraud-detection.json → investigation_efficiency_improvement"
+        }
+      }
+    },
+    "aquaculture": {
+      "mortality_prediction": {
+        "name": "Mortality Prediction ROI",
+        "description": "Calculate expected ROI from AI-based mortality prediction",
+        "inputs": {
+          "annual_production_value": {
+            "description": "Annual value of fish/shrimp production",
+            "unit": "dollars",
+            "example": 10000000
+          },
+          "current_mortality_rate": {
+            "description": "Current mortality rate as percentage",
+            "unit": "percent",
+            "example": 15
+          },
+          "annual_feed_cost": {
+            "description": "Annual feed expenditure",
+            "unit": "dollars",
+            "example": 4000000
+          },
+          "annual_treatment_cost": {
+            "description": "Annual treatment and medication cost",
+            "unit": "dollars",
+            "example": 500000
+          },
+          "implementation_cost": {
+            "description": "One-time cost (sensors, software, integration)",
+            "unit": "dollars",
+            "example": 300000
+          },
+          "annual_operating_cost": {
+            "description": "Annual operating cost",
+            "unit": "dollars",
+            "example": 60000
+          }
+        },
+        "formulas": {
+          "mortality_value_at_risk": "annual_production_value * (current_mortality_rate / 100)",
+          "mortality_savings": "mortality_value_at_risk * (mortality_reduction_percent / 100)",
+          "feed_savings": "annual_feed_cost * (feed_waste_reduction_percent / 100)",
+          "treatment_savings": "annual_treatment_cost * (treatment_effectiveness_improvement_percent / 100) * 0.3",
+          "total_annual_benefit": "mortality_savings + feed_savings + treatment_savings",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "mortality_reduction_percent": "aquaculture/mortality-prediction.json → mortality_reduction",
+          "feed_waste_reduction_percent": "aquaculture/mortality-prediction.json → feed_waste_reduction",
+          "treatment_effectiveness_improvement_percent": "aquaculture/mortality-prediction.json → treatment_effectiveness_improvement"
+        },
+        "example_calculation": {
+          "inputs": {
+            "annual_production_value": 10000000,
+            "current_mortality_rate": 15,
+            "annual_feed_cost": 4000000,
+            "annual_treatment_cost": 500000,
+            "implementation_cost": 300000,
+            "annual_operating_cost": 60000
+          },
+          "using_p50_benchmarks": {
+            "mortality_reduction_percent": 15,
+            "feed_waste_reduction_percent": 12,
+            "treatment_effectiveness_improvement_percent": 25,
+            "mortality_savings": 225000,
+            "feed_savings": 480000,
+            "treatment_savings": 37500,
+            "total_annual_benefit": 742500,
+            "net_annual_benefit": 682500,
+            "payback_months": 5.3,
+            "three_year_roi": 582
+          }
+        }
+      },
+      "feed_optimization": {
+        "name": "Feed Optimization ROI",
+        "description": "Calculate expected ROI from AI-based feed optimization",
+        "inputs": {
+          "annual_feed_cost": {
+            "description": "Annual feed expenditure",
+            "unit": "dollars",
+            "example": 4000000
+          },
+          "annual_production_value": {
+            "description": "Annual value of production",
+            "unit": "dollars",
+            "example": 10000000
+          },
+          "feeding_labor_cost": {
+            "description": "Annual labor cost for feeding operations",
+            "unit": "dollars",
+            "example": 200000
+          },
+          "implementation_cost": {
+            "description": "One-time cost",
+            "unit": "dollars",
+            "example": 250000
+          },
+          "annual_operating_cost": {
+            "description": "Annual operating cost",
+            "unit": "dollars",
+            "example": 50000
+          }
+        },
+        "formulas": {
+          "feed_cost_savings": "annual_feed_cost * (feed_cost_reduction_percent / 100)",
+          "growth_value_improvement": "annual_production_value * (growth_rate_improvement_percent / 100) * 0.5",
+          "labor_savings": "feeding_labor_cost * (feeding_labor_reduction_percent / 100)",
+          "total_annual_benefit": "feed_cost_savings + growth_value_improvement + labor_savings",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "feed_cost_reduction_percent": "aquaculture/feed-optimization.json → feed_cost_reduction",
+          "growth_rate_improvement_percent": "aquaculture/feed-optimization.json → growth_rate_improvement",
+          "feeding_labor_reduction_percent": "aquaculture/feed-optimization.json → feeding_labor_reduction"
+        }
+      }
+    },
+    "healthcare": {
+      "document_processing": {
+        "name": "Healthcare Document Processing ROI",
+        "description": "Calculate expected ROI from AI-powered document processing",
+        "inputs": {
+          "annual_document_volume": {
+            "description": "Number of documents processed per year",
+            "unit": "count",
+            "example": 1000000
+          },
+          "current_cost_per_document": {
+            "description": "Current average cost to process a document",
+            "unit": "dollars",
+            "example": 5
+          },
+          "annual_prior_auth_volume": {
+            "description": "Number of prior authorizations per year",
+            "unit": "count",
+            "example": 100000
+          },
+          "prior_auth_delay_cost": {
+            "description": "Average cost of prior auth delay (patient/provider time)",
+            "unit": "dollars",
+            "example": 50
+          },
+          "implementation_cost": {
+            "description": "One-time implementation cost",
+            "unit": "dollars",
+            "example": 800000
+          },
+          "annual_operating_cost": {
+            "description": "Annual platform cost",
+            "unit": "dollars",
+            "example": 150000
+          }
+        },
+        "formulas": {
+          "document_processing_savings": "annual_document_volume * current_cost_per_document * (staff_time_reduction_percent / 100)",
+          "prior_auth_savings": "annual_prior_auth_volume * prior_auth_delay_cost * (prior_auth_turnaround_improvement_percent / 100)",
+          "total_annual_benefit": "document_processing_savings + prior_auth_savings",
+          "net_annual_benefit": "total_annual_benefit - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "staff_time_reduction_percent": "healthcare/document-processing.json → staff_time_reduction",
+          "prior_auth_turnaround_improvement_percent": "healthcare/document-processing.json → prior_auth_turnaround_improvement"
+        }
+      }
+    },
+    "general": {
+      "llm_implementation": {
+        "name": "LLM Implementation ROI",
+        "description": "Calculate expected ROI from enterprise LLM deployment",
+        "inputs": {
+          "target_user_count": {
+            "description": "Number of users who will use the LLM tool",
+            "unit": "count",
+            "example": 500
+          },
+          "average_hourly_cost": {
+            "description": "Average fully-loaded hourly cost per employee",
+            "unit": "dollars",
+            "example": 75
+          },
+          "tasks_per_user_per_day": {
+            "description": "Number of LLM-applicable tasks per user per day",
+            "unit": "count",
+            "example": 10
+          },
+          "average_task_duration_minutes": {
+            "description": "Average time to complete task manually",
+            "unit": "minutes",
+            "example": 15
+          },
+          "working_days_per_year": {
+            "description": "Working days per year",
+            "unit": "days",
+            "example": 250
+          },
+          "implementation_cost": {
+            "description": "One-time implementation cost",
+            "unit": "dollars",
+            "example": 500000
+          },
+          "annual_operating_cost": {
+            "description": "Annual API and platform cost",
+            "unit": "dollars",
+            "example": 200000
+          }
+        },
+        "formulas": {
+          "annual_task_volume": "target_user_count * tasks_per_user_per_day * working_days_per_year",
+          "current_task_hours": "annual_task_volume * (average_task_duration_minutes / 60)",
+          "hours_saved": "current_task_hours * (time_savings_per_task_percent / 100) * (user_adoption_rate_percent / 100)",
+          "labor_savings": "hours_saved * average_hourly_cost",
+          "net_annual_benefit": "labor_savings - annual_operating_cost",
+          "payback_months": "(implementation_cost / net_annual_benefit) * 12",
+          "three_year_roi": "((net_annual_benefit * 3) - implementation_cost) / implementation_cost * 100"
+        },
+        "benchmark_references": {
+          "time_savings_per_task_percent": "general/llm-implementation.json → time_savings_per_task",
+          "user_adoption_rate_percent": "general/llm-implementation.json → user_adoption_rate",
+          "task_completion_rate_percent": "general/llm-implementation.json → task_completion_rate"
+        },
+        "example_calculation": {
+          "inputs": {
+            "target_user_count": 500,
+            "average_hourly_cost": 75,
+            "tasks_per_user_per_day": 10,
+            "average_task_duration_minutes": 15,
+            "working_days_per_year": 250,
+            "implementation_cost": 500000,
+            "annual_operating_cost": 200000
+          },
+          "using_p50_benchmarks": {
+            "time_savings_per_task_percent": 40,
+            "user_adoption_rate_percent": 40,
+            "annual_task_volume": 1250000,
+            "current_task_hours": 312500,
+            "hours_saved": 50000,
+            "labor_savings": 3750000,
+            "net_annual_benefit": 3550000,
+            "payback_months": 1.7,
+            "three_year_roi": 2030
+          }
+        }
+      }
+    }
+  },
+  "disclaimers": [
+    "ROI calculations are estimates based on industry benchmark data",
+    "Actual results will vary based on implementation quality, organizational readiness, and market conditions",
+    "Implementation costs vary significantly based on existing infrastructure and integration complexity",
+    "Consult with implementation partners for project-specific ROI analysis",
+    "Benchmarks reflect median (p50) performance; your results may be higher or lower"
+  ]
+}

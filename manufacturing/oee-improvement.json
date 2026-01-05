@@ -4,6 +4,11 @@
   "last_updated": "2024-12",
   "sample_size": 47,
   "methodology_notes": "Data collected from discrete and process manufacturing implementations with minimum 6-month production deployment. OEE calculations standardized using SEMI E10 methodology where applicable.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 14.3,
+    "reliability": "moderate"
+  },
   "benchmarks": {
     "oee_improvement_percent": {
       "description": "Percentage point improvement in Overall Equipment Effectiveness after AI implementation",

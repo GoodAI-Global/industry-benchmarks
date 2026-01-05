@@ -4,6 +4,11 @@
   "last_updated": "2024-12",
   "sample_size": 35,
   "methodology_notes": "AI-based document processing in healthcare administration including medical records, claims, prior authorizations, and clinical documentation. Minimum 6-month deployment with documented accuracy and throughput metrics.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 16.6,
+    "reliability": "moderate"
+  },
   "benchmarks": {
     "extraction_accuracy": {
       "description": "Accuracy of data extraction from unstructured clinical documents",

@@ -50,9 +50,23 @@ industry-benchmarks/
 ├── healthcare/
 │   ├── diagnostic-ai.json
 │   └── document-processing.json
-└── general/
-    ├── llm-implementation.json
-    └── computer-vision.json
+├── finance/
+│   ├── credit-scoring.json
+│   ├── aml-detection.json
+│   └── trading-analytics.json
+├── retail/
+│   ├── demand-forecasting.json
+│   ├── pricing-optimization.json
+│   └── personalization.json
+├── logistics/
+│   ├── route-optimization.json
+│   ├── warehouse-automation.json
+│   └── supply-chain-visibility.json
+├── general/
+│   ├── llm-implementation.json
+│   └── computer-vision.json
+└── tools/
+    └── roi-calculator.json
 ```
 
 ### Python Example
@@ -162,6 +176,24 @@ All benchmarks require a minimum sample size of 20 implementations to ensure sta
 - **p50 (50th percentile)**: The median—half perform better, half perform worse
 - **p75 (75th percentile)**: Only 25% of implementations perform better
 - **p90 (90th percentile)**: Top 10% of implementations
+
+### Confidence Intervals
+
+Each benchmark file includes statistical confidence information:
+
+```json
+"confidence": {
+  "level": 0.95,
+  "margin_of_error_percent": 14.3,
+  "reliability": "moderate"
+}
+```
+
+| Reliability | Sample Size | Margin of Error | Interpretation |
+|-------------|-------------|-----------------|----------------|
+| **high** | 50+ | <15% | Production-ready benchmarks |
+| **moderate** | 30-49 | 15-18% | Reliable with caveats |
+| **emerging** | 20-29 | 18-22% | Directionally useful, expect variance |
 
 ### Metric Notes
 

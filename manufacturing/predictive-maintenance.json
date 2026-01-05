@@ -4,6 +4,11 @@
   "last_updated": "2024-12",
   "sample_size": 62,
   "methodology_notes": "Data from predictive maintenance implementations across heavy industry, discrete manufacturing, and process industries. Minimum 12-month deployment with documented before/after maintenance records.",
+  "confidence": {
+    "level": 0.95,
+    "margin_of_error_percent": 12.4,
+    "reliability": "high"
+  },
   "benchmarks": {
     "failure_prediction_accuracy": {
       "description": "Percentage of actual failures correctly predicted within the specified lead time window",
