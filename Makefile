@@ -24,21 +24,7 @@ setup:
 # Lint JSON files
 lint:
 	@echo "Linting JSON files..."
-	@python3 -c '\
-import json; \
-from pathlib import Path; \
-errors = []; \
-for f in Path(".").rglob("*.json"): \
-    try: \
-        json.loads(f.read_text()); \
-    except json.JSONDecodeError as e: \
-        errors.append(f"{f}: {e}"); \
-        print(f"FAIL: {f}"); \
-if errors: \
-    exit(1); \
-else: \
-    print("All JSON files are valid."); \
-'
+	@python3 scripts/lint.py
 
 # Run tests
 test:
@@ -50,7 +36,7 @@ test:
 clean:
 	@echo "Cleaning..."
 	rm -rf __pycache__ .pytest_cache
-	rm -rf tests/__pycache__
+	rm -rf tests/__pycache__ scripts/__pycache__
 	find . -name "*.pyc" -delete
 	find . -name ".DS_Store" -delete
 	@echo "Clean complete."
