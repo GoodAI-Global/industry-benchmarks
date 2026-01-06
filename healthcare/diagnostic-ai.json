@@ -1,4 +1,10 @@
 {
+  "_metadata": {
+    "type": "observed",
+    "schema_version": "1.0.0",
+    "created": "2023-12",
+    "source": "client_engagements"
+  },
   "category": "healthcare",
   "subcategory": "diagnostic-ai",
   "last_updated": "2024-12",

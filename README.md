@@ -96,6 +96,12 @@ Each JSON file contains:
 
 ```json
 {
+  "_metadata": {
+    "type": "observed",
+    "schema_version": "1.0.0",
+    "created": "2023-06",
+    "source": "client_engagements"
+  },
   "category": "insurance",
   "subcategory": "claims-automation",
   "sample_size": 34,
@@ -120,6 +126,7 @@ Each JSON file contains:
 
 | Field | Description |
 |-------|-------------|
+| `_metadata.type` | `observed` (real data), `synthetic`, or `illustrative` |
 | `p25` | Bottom quartile (75% perform better) |
 | `p50` | Median performance |
 | `p75` | Good performance (top 25%) |
@@ -130,7 +137,8 @@ Each JSON file contains:
 
 ## Documentation
 
-- [METHODOLOGY.md](METHODOLOGY.md) — Data collection and validation approach
+- [METHODOLOGY.md](METHODOLOGY.md) — Data collection, validation, **assumptions, and limitations**
+- [DATA_SOURCES.md](DATA_SOURCES.md) — Data origin, licensing, and provenance
 - [CONTRIBUTING.md](CONTRIBUTING.md) — How to submit benchmark data
 - [SECURITY.md](SECURITY.md) — Vulnerability reporting
 - [CHANGELOG.md](CHANGELOG.md) — Release history
@@ -159,6 +167,20 @@ make clean
 ## License
 
 [CC-BY-4.0](LICENSE) — Free to use, share, and adapt with attribution.
+
+---
+
+## Disclaimers
+
+> **Important**: Read [METHODOLOGY.md](METHODOLOGY.md) before using this data for decision-making.
+
+- **Past performance ≠ future results**: These benchmarks reflect historical implementations; your results will vary
+- **Observational data only**: No controlled experiments; causation cannot be established
+- **Context matters**: Industry, organization size, and implementation approach significantly affect outcomes
+- **Not prescriptive**: This data shows what others achieved, not how to achieve it
+- **Sample limitations**: See `confidence.reliability` in each file for data maturity indicators
+
+For assumptions and detailed limitations, see [METHODOLOGY.md § Key Assumptions](METHODOLOGY.md#key-assumptions) and [§ Limitations](METHODOLOGY.md#limitations).
 
 ---
 

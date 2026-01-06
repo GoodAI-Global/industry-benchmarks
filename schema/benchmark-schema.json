@@ -4,8 +4,34 @@
   "title": "Enterprise AI Benchmark Schema",
   "description": "Schema for validating Good AI benchmark data files. All benchmarks are based on real-world deployments.",
   "type": "object",
-  "required": ["category", "subcategory", "last_updated", "sample_size", "methodology_notes", "benchmarks"],
+  "required": ["category", "subcategory", "last_updated", "sample_size", "methodology_notes", "benchmarks", "_metadata"],
   "properties": {
+    "_metadata": {
+      "type": "object",
+      "description": "Metadata about this benchmark file for reproducibility and provenance",
+      "required": ["type", "schema_version"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["observed", "synthetic", "illustrative"],
+          "description": "Data type: 'observed' (real-world measurements), 'synthetic' (generated for testing), 'illustrative' (examples only)"
+        },
+        "schema_version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$",
+          "description": "Schema version this file conforms to (semver format)"
+        },
+        "created": {
+          "type": "string",
+          "pattern": "^\\d{4}-(0[1-9]|1[0-2])$",
+          "description": "Month file was first created (YYYY-MM)"
+        },
+        "source": {
+          "type": "string",
+          "description": "Primary data source category"
+        }
+      }
+    },
     "category": {
       "type": "string",
       "description": "Primary industry or domain category",

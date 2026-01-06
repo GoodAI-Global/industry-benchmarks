@@ -203,6 +203,61 @@ Known sources of potential bias:
 
 We mitigate these through diverse sourcing, independent validation, and transparent documentation.
 
+## Key Assumptions
+
+This benchmark data is based on the following assumptions:
+
+### Technical Assumptions
+- **Comparable technology maturity**: Implementations use production-grade AI/ML systems, not experimental prototypes
+- **Standard deployment practices**: Organizations followed reasonable MLOps and deployment practices
+- **Representative workloads**: Measured workloads reflect typical production usage, not stress tests or edge cases
+
+### Business Assumptions
+- **Organizational readiness**: Implementing organizations had baseline data infrastructure and change management capabilities
+- **Resource adequacy**: Projects had sufficient budget, talent, and executive support
+- **Process stability**: Business processes were stable during measurement period (no major reorganizations)
+
+### Statistical Assumptions
+- **Independence**: Each implementation is independent (no shared models, vendors, or datasets across entries)
+- **Stationarity**: Underlying performance distributions are relatively stable over the data collection period
+- **Representativeness**: Sample represents the broader population of enterprise AI implementations
+
+### Measurement Assumptions
+- **Honest reporting**: Data contributors reported metrics accurately and completely
+- **Consistent definitions**: Metric definitions were interpreted consistently across organizations
+- **Comparable baselines**: Pre-implementation baselines were measured using similar methodologies
+
+## Limitations
+
+Users should be aware of the following limitations when using this benchmark data:
+
+### Data Limitations
+| Limitation | Impact | Mitigation |
+|------------|--------|------------|
+| **Sample sizes vary by category** | Newer categories (aquaculture, logistics) have wider confidence intervals | Confidence metrics included; reliability ratings provided |
+| **Geographic concentration** | Data skews toward North America and Western Europe | Noted in category-specific methodology_notes |
+| **Time lag** | Benchmarks reflect implementations completed 6-24 months ago | Quarterly updates; last_updated timestamps |
+| **Industry coverage gaps** | Some industries (government, education) underrepresented | New categories added as data becomes available |
+
+### Methodological Limitations
+- **No controlled experiments**: All data is observational; causation cannot be definitively established
+- **Varying baseline quality**: Pre-implementation baseline measurements vary in rigor
+- **Aggregation masks variance**: Percentiles hide within-organization variance and implementation-specific factors
+- **Technology evolution**: Rapid AI advancement may make older benchmarks less applicable
+
+### Usage Limitations
+- **Not predictive**: Past performance does not guarantee future results for new implementations
+- **Context-dependent**: Results depend heavily on organizational factors not captured in metrics
+- **Not prescriptive**: Benchmarks show "what" was achieved, not "how" to achieve it
+- **Single point in time**: Metrics represent a snapshot; ongoing performance may differ
+
+### What This Data Cannot Tell You
+- Whether AI is the right solution for your specific problem
+- Which vendor, technology, or architecture to choose
+- How long your implementation will take
+- What your specific ROI will be
+- Whether your organization is ready for AI implementation
+
 ## Contact
 
 Questions about methodology should be directed to: methodology@goodai.com

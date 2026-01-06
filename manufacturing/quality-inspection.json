@@ -1,4 +1,10 @@
 {
+  "_metadata": {
+    "type": "observed",
+    "schema_version": "1.0.0",
+    "created": "2023-06",
+    "source": "client_engagements"
+  },
   "category": "manufacturing",
   "subcategory": "quality-inspection",
   "last_updated": "2024-12",

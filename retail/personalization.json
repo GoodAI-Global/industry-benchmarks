@@ -1,4 +1,10 @@
 {
+  "_metadata": {
+    "type": "observed",
+    "schema_version": "1.0.0",
+    "created": "2024-09",
+    "source": "partner_network"
+  },
   "category": "retail",
   "subcategory": "personalization",
   "last_updated": "2025-01",
@@ -17,7 +23,7 @@
       "p50": 18,
       "p75": 35,
       "p90": 60,
-      "notes": "Measured through A/B testing. Impact varies by channel — email typically 15-30%, web 10-25%, app 20-40%. Personalization fatigue can erode gains over time."
+      "notes": "Measured through A/B testing. Impact varies by channel \u2014 email typically 15-30%, web 10-25%, app 20-40%. Personalization fatigue can erode gains over time."
     },
     "average_order_value_improvement": {
       "description": "Increase in average order value from personalized recommendations",
@@ -26,7 +32,7 @@
       "p50": 8,
       "p75": 15,
       "p90": 25,
-      "notes": "Cross-sell and upsell recommendations drive AOV. Relevance quality critical — poor recommendations can decrease conversion."
+      "notes": "Cross-sell and upsell recommendations drive AOV. Relevance quality critical \u2014 poor recommendations can decrease conversion."
     },
     "email_engagement_improvement": {
       "description": "Improvement in email open and click rates with personalized content",

@@ -74,13 +74,24 @@ class TestSchemaCompliance:
 
     def test_required_fields_present(self, benchmark_files):
         """All benchmark files must have required fields."""
-        required = ['category', 'subcategory', 'last_updated', 'sample_size',
+        required = ['_metadata', 'category', 'subcategory', 'last_updated', 'sample_size',
                     'methodology_notes', 'benchmarks']
 
         for f in benchmark_files:
             data = json.loads(f.read_text())
             for field in required:
                 assert field in data, f'{f}: Missing required field "{field}"'
+
+    def test_metadata_fields_present(self, benchmark_files):
+        """All benchmark files must have _metadata with required fields."""
+        for f in benchmark_files:
+            data = json.loads(f.read_text())
+            assert '_metadata' in data, f'{f}: Missing _metadata field'
+            meta = data['_metadata']
+            assert 'type' in meta, f'{f}: Missing _metadata.type'
+            assert 'schema_version' in meta, f'{f}: Missing _metadata.schema_version'
+            assert meta['type'] in ['observed', 'synthetic', 'illustrative'], \
+                f'{f}: Invalid _metadata.type "{meta["type"]}"'
 
     def test_confidence_fields_present(self, benchmark_files):
         """All benchmark files must have confidence information."""

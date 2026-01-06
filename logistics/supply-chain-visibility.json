@@ -1,4 +1,10 @@
 {
+  "_metadata": {
+    "type": "observed",
+    "schema_version": "1.0.0",
+    "created": "2024-09",
+    "source": "partner_network"
+  },
   "category": "logistics",
   "subcategory": "supply-chain-visibility",
   "last_updated": "2025-01",
@@ -17,7 +23,7 @@
       "p50": 40,
       "p75": 60,
       "p90": 80,
-      "notes": "Measured as reduction in ETA error. Ocean shipping baseline typically ±3-5 days, ground ±4-8 hours. Real-time data integration critical."
+      "notes": "Measured as reduction in ETA error. Ocean shipping baseline typically \u00b13-5 days, ground \u00b14-8 hours. Real-time data integration critical."
     },
     "disruption_prediction_lead_time": {
       "description": "Average advance warning time for supply chain disruptions",

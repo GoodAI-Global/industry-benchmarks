@@ -1,4 +1,10 @@
 {
+  "_metadata": {
+    "type": "observed",
+    "schema_version": "1.0.0",
+    "created": "2024-09",
+    "source": "partner_network"
+  },
   "category": "logistics",
   "subcategory": "warehouse-automation",
   "last_updated": "2025-01",
