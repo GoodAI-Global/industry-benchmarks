@@ -1,0 +1,25 @@
+# Code Owners for Enterprise AI Benchmarks
+# These owners will be requested for review on PRs that modify matching paths.
+
+# Default owners for everything
+* @GoodAI-Global/benchmarks-team
+
+# Schema changes require additional review
+/schema/ @GoodAI-Global/benchmarks-team @GoodAI-Global/data-quality
+
+# CI/CD and infrastructure
+/.github/ @GoodAI-Global/benchmarks-team
+/Makefile @GoodAI-Global/benchmarks-team
+
+# Industry-specific data owners
+/manufacturing/ @GoodAI-Global/benchmarks-team
+/insurance/ @GoodAI-Global/benchmarks-team
+/aquaculture/ @GoodAI-Global/benchmarks-team
+/healthcare/ @GoodAI-Global/benchmarks-team
+/finance/ @GoodAI-Global/benchmarks-team
+/retail/ @GoodAI-Global/benchmarks-team
+/logistics/ @GoodAI-Global/benchmarks-team
+/general/ @GoodAI-Global/benchmarks-team
+
+# Documentation
+/*.md @GoodAI-Global/benchmarks-team
